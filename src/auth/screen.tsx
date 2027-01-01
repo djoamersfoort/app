@@ -91,7 +91,7 @@ export default function AuthScreen({
   }
 
   return (
-    <Box className="flex-1 bg-primary">
+    <Box className="safe-area-all flex-1 bg-primary">
       <SafeAreaView style={{ flex: 1 }}>
         <VStack className="flex-1 justify-between p-6">
           <VStack className="flex-1 items-center justify-center gap-4">

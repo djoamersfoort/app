@@ -4,7 +4,7 @@
     "slug": "djo",
     "owner": "de-jonge-onderzoekers-amersfoort",
     "scheme": "djo",
-    "version": "2.0.1",
+    "version": "2.0.2",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -12,7 +12,7 @@
       "**/*"
     ],
     "ios": {
-      "buildNumber": "4",
+      "buildNumber": "5",
       "userInterfaceStyle": "automatic",
       "supportsTablet": false,
       "bundleIdentifier": "nl.djoamersfoort.djo",
@@ -40,9 +40,10 @@
         }
       },
       "googleServicesFile": "./google-services.json",
-      "versionCode": 32
+      "versionCode": 33
     },
     "web": {
+      "output": "single",
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
@@ -62,6 +63,14 @@
       "@react-native-community/datetimepicker",
       "expo-sharing",
       "expo-status-bar",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableMinifyInReleaseBuilds": true
+          }
+        }
+      ],
       [
         "expo-splash-screen",
         {
