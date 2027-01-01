@@ -18,7 +18,7 @@ jobs:
 
       - uses: actions/setup-node@v6
         with:
-          node-version: "22.x"
+          node-version: "24.x"
           registry-url: "https://registry.npmjs.org"
 
       - name: Install packages
@@ -26,3 +26,6 @@ jobs:
 
       - name: Run prettier
         run: npm run check
+
+      - name: Run test
+        run: npm run test
