@@ -13,6 +13,7 @@ import Section from "../section";
 import Icon from "../icon";
 import { IconButton, Placeholder } from "../screen";
 import DatePicker from "./date-picker";
+import { availabilityLabel } from "./slot-status";
 
 function weekday(date: string) {
   return new Date(date).toLocaleDateString("nl-NL", { weekday: "long" });
@@ -20,7 +21,6 @@ function weekday(date: string) {
 
 function SlotCard({ slot, index }: { slot: Slot; index: number }) {
   const router = useRouter();
-  const total = slot.available + slot.taken;
   const full = slot.available === 0;
 
   return (
@@ -74,7 +74,7 @@ function SlotCard({ slot, index }: { slot: Slot; index: number }) {
           </Badge>
 
           <Badge
-            variant={full ? "destructive" : "secondary"}
+            variant={slot.closed || full ? "destructive" : "secondary"}
             className="rounded-full"
           >
             <Icon
@@ -83,7 +83,7 @@ function SlotCard({ slot, index }: { slot: Slot; index: number }) {
               className={"mr-1 text-muted-foreground"}
             />
             <BadgeText className="normal-case">
-              {full ? "Vol" : `${slot.available}/${total} vrij`}
+              {availabilityLabel(slot)}
             </BadgeText>
           </Badge>
         </VStack>
