@@ -73,11 +73,11 @@ export default function SearchScreen() {
   }
 
   return (
-    <Box className="safe-area-top-sides flex-1 bg-background">
+    <Box className="flex-1 bg-background">
       <SafeAreaView style={{ flex: 1 }} edges={["top", "right", "left"]}>
         <HStack className="items-center gap-2 px-4 py-3">
           <Pressable
-            onPress={() => router.back()}
+            onPress={router.back}
             accessibilityLabel="Terug"
             className="h-10 w-10 items-center justify-center rounded-full active:opacity-60"
           >

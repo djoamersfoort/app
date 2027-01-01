@@ -1,5 +1,4 @@
 import { ReactNode } from "react";
-import { Platform } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Box } from "@/components/ui/box";
 import { HStack } from "@/components/ui/hstack";
@@ -32,8 +31,8 @@ export function ScreenHeader({
 
   return (
     <Box
-      className="safe-area-screen-header border-b border-border bg-secondary px-4 pb-4"
-      style={Platform.OS === "web" ? undefined : { paddingTop: insets.top + 4 }}
+      className="border-b border-border bg-secondary px-4 pb-4"
+      style={{ paddingTop: insets.top + 4 }}
     >
       <HStack className="items-center gap-2">
         <Box className="flex-1">

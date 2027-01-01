@@ -91,7 +91,7 @@ export function AuthProvider({ children }: { children: JSX.Element }) {
 
       {/* Demo mode is easy to forget you are in; keep a persistent reminder. */}
       {guestWarning && state.authenticated === Authed.GUEST && (
-        <Box className="safe-area-bottom absolute inset-x-0 bottom-0">
+        <Box className="absolute inset-x-0 bottom-0">
           <SafeAreaView edges={["bottom"]}>
             <HStack className="m-4 items-center gap-3 rounded-2xl bg-destructive p-4">
               <Icon

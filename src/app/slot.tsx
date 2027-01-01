@@ -61,7 +61,7 @@ export default function SlotScreen() {
 
   if (isPending || !slot)
     return (
-      <Box className="safe-area-right-bottom-left flex-1 bg-background">
+      <Box className="flex-1 bg-background">
         {header}
         <Placeholder
           isPending={isPending}
@@ -78,7 +78,7 @@ export default function SlotScreen() {
   const blocked = !slot.is_registered && slot.available === 0 && !tutor;
 
   return (
-    <Box className="safe-area-right-bottom-left flex-1 bg-background">
+    <Box className="flex-1 bg-background">
       {header}
       <SafeAreaView style={{ flex: 1 }} edges={["right", "bottom", "left"]}>
         <ScrollView>

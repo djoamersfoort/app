@@ -20,7 +20,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v6
         with:
-          node-version: "24.x"
+          node-version: "22.x"
 
       - uses: actions/setup-java@v4
         with:
@@ -28,7 +28,7 @@ jobs:
           java-version: "17"
 
       - name: Setup Expo
-        uses: expo/expo-github-action@v9
+        uses: expo/expo-github-action@v7
         with:
           token: ${{ secrets.EXPO_TOKEN }}
           expo-version: latest
