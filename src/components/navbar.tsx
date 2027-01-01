@@ -1,4 +1,4 @@
-import { getHeaderTitle } from "expo-router/react-navigation";
+import { Platform } from "react-native";
 import { NativeStackHeaderProps, useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Box } from "@/components/ui/box";
@@ -18,17 +18,17 @@ export default function CustomNavigationBar({
 }: NativeStackHeaderProps) {
   const router = useRouter();
   const insets = useSafeAreaInsets();
-  const title = getHeaderTitle(options, route.name);
+  const title = options.title ?? route.name;
 
   return (
     <Box
-      className="border-b border-border bg-background px-2 pb-2"
-      style={{ paddingTop: insets.top }}
+      className="safe-area-top border-b border-border bg-background px-2 pb-2"
+      style={Platform.OS === "web" ? undefined : { paddingTop: insets.top }}
     >
       <HStack className="min-h-12 items-center gap-1">
         {back ? (
           <Pressable
-            onPress={router.back}
+            onPress={() => router.back()}
             accessibilityRole="button"
             accessibilityLabel="Terug"
             className="h-10 w-10 items-center justify-center rounded-full active:opacity-60"

@@ -101,7 +101,7 @@ type IBadgeIconProps = React.ComponentPropsWithoutRef<typeof PrimitiveIcon> &
     size?: number;
   };
 
-const StyledUIIcon = styled(UIIcon, {
+const StyledUIIcon = (styled as any)(UIIcon, {
   className: {
     target: "style",
     nativeStyleToProp: {

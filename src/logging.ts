@@ -70,7 +70,7 @@ class Logging {
   private flush() {
     try {
       if (!this.file.exists) this.file.create({ intermediates: true });
-      this.file.write(this.buffer);
+      this.file.writeSync(this.buffer);
     } catch (error) {
       // Logging must never take the app down with it.
       console.log(`[LOGGING] could not write log: ${error}`);

@@ -1,5 +1,5 @@
 import { useColorScheme } from "react-native";
-import { NativeTabs } from "expo-router/unstable-native-tabs";
+import { NativeTabs } from "expo-router/native-tabs";
 import MaterialCommunityIcons from "@expo/vector-icons/MaterialCommunityIcons";
 import { Authed, useAuth } from "@/auth";
 import { theme } from "@/theme";
