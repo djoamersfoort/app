@@ -19,6 +19,7 @@ import "@/logging";
 
 import { GluestackUIProvider } from "@/components/ui/gluestack-ui-provider";
 import "@/global.css";
+import "@/webStyles";
 
 Notifications?.setNotificationHandler({
   handleNotification: async () => ({
