@@ -36,6 +36,7 @@ export interface Slot {
   date: string;
   presence?: Presence[];
 
+  closed: boolean;
   available: number;
   taken: number;
   is_registered: boolean;
@@ -56,6 +57,7 @@ export const demoSlots: Slot[] = [
     tutors: ["Henk", "Pieter", "Frans"],
     date: nextFriday(new Date()).toDateString(),
 
+    closed: false,
     available: 8,
     taken: 4,
     is_registered: false,
@@ -68,6 +70,7 @@ export const demoSlots: Slot[] = [
     tutors: ["Henk", "Anita"],
     date: nextSaturday(new Date()).toDateString(),
 
+    closed: false,
     available: 2,
     taken: 10,
     is_registered: true,
